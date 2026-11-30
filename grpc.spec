@@ -20,11 +20,11 @@
 %global s3_shortcommit %(c=%{s3_commit}; echo ${c:0:7})
 
 %global s4_name boringssl
-%global s4_commit 3adc3d1aba162a578e2547f329fcce8659b8e89c
+%global s4_commit 427ec40cc8edc545253289232e885708c409e5ea
 %global s4_shortcommit %(c=%{s4_commit}; echo ${c:0:7})
 
 %global s5_name data-plane-api
-%global s5_commit 6ef568cf4a67362849911d1d2a546fd9f35db2ff
+%global s5_commit 005c18a923f166a793a1c227171398dab883cc5d
 %global s5_shortcommit %(c=%{s5_commit}; echo ${c:0:7})
 
 %global s6_name googleapis
@@ -68,7 +68,7 @@
 %global s15_shortcommit %(c=%{s15_commit}; echo ${c:0:7})
 
 Name:           grpc
-Version:        1.85.4
+Version:        1.86.0
 Release:        1
 Summary:        Modern, open source, high-performance remote procedure call (RPC) framework
 License:        ASL 2.0

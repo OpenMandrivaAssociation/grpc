@@ -2,7 +2,6 @@ sources:
   benchmark-12235e2.tar.gz: 63ab1c5db46c4f46db7d23cb81661a4b799672d3
   bloaty-60209eb.tar.gz: b185c91ec513d44723e8b4bc6e91014febea35ed
   cel-spec-9f069b3.tar.gz: 17e708f7ea8c1ecc747aa8ad51974e8574cc6152
-  data-plane-api-6ef568c.tar.gz: 845363b14c2ca0b8eaa29c18d9e0fe3297a90658
   googleapis-2193a2b.tar.gz: 2367aeb0bf8da5024715d6953eb3fc2e4073612f
   googletest-52eb810.tar.gz: 7c0be721a7b9e4bd22ee662e37d584a5e2072c27
   opencensus-proto-4aa53e1.tar.gz: 572ec1f1c37082f7e85fc158083affce570a2b52
@@ -11,7 +10,8 @@ sources:
   re2-0c5616d.tar.gz: d62b7d8ecb362a26d694104603e44380b38b1919
   xds-3a472e5.tar.gz: 69427a0ae15f93f3dc2669ebbe2657af3d25927a
   xds-ee656c7.tar.gz: d66f431940d4f046d7431dee652507602a91b776
-  boringssl-3adc3d1.tar.gz: 5f7b623331d1e26fa708951dcc9bfe6d1ee146e3
   protobuf-35cd01f.tar.gz: 65cf6208959967a0f743097104e92df5fd9304ab
   grpc-proto-dd549fc.tar.gz: 8f856544d596cb45fb696adfaed67e94be88d90c
-  grpc-1.85.4.tar.gz: aafeaa0c8a6178571e70b9440d5f232af6281a1b
+  grpc-1.86.0.tar.gz: b4f890363eac804a73063d96d286c6771ba92552
+  boringssl-427ec40.tar.gz: e54cbcb0a8c4522ab8e504812f2d59e9a6ef7851
+  data-plane-api-005c18a.tar.gz: b6b8580829cdc8682bc986f731dc37e0fd8c8704

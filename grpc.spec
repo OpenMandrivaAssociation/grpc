@@ -117,6 +117,7 @@ BuildRequires:	python%{pyver}dist(pip)
 grpc-1.53.2-grpc_build-cli-always-and-install-cli.patch
 grpc-1.75.1-dont-set-std-c++-for-c.patch
 0002-Support-system-Abseil-in-Python-build-and-bump-C-sta.patch
+grpc-1.86.0-openssl-4-x509-name-const.patch
 
 %description
 gRPC is a modern open source high performance RPC framework that can run in any

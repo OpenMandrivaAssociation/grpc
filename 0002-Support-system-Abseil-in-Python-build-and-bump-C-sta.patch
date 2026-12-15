@@ -1,6 +1,6 @@
---- a/setup.py
-+++ b/setup.py
-@@ -209,7 +209,7 @@
+--- a/setup.py	2026-12-14 14:32:18.000000000 +0100
++++ b/setup.py	2026-12-15 04:49:31.881866051 +0100
+@@ -239,7 +239,7 @@
      )
      cxx = shlex.split(os.environ.get("CXX", "c++"))
      cpp_test = subprocess.Popen(
@@ -9,7 +9,7 @@
          stdin=PIPE,
          stdout=PIPE,
          stderr=PIPE,
-@@ -220,7 +220,7 @@
+@@ -250,7 +250,7 @@
      # Double-check to see if -latomic actually can solve the problem.
      # https://github.com/grpc/grpc/issues/22491
      cpp_test = subprocess.Popen(
@@ -18,7 +18,7 @@
          stdin=PIPE,
          stdout=PIPE,
          stderr=PIPE,
-@@ -263,7 +263,7 @@
+@@ -293,7 +293,7 @@
      EXTRA_ENV_COMPILE_ARGS = ""
      if "win32" in sys.platform:
          # MSVC by defaults uses C++14 and C89 so both needs to be configured.
@@ -27,12 +27,12 @@
          EXTRA_ENV_COMPILE_ARGS += " /std:c11"
          # We need to statically link the C++ Runtime, only the C runtime is
          # available dynamically
-@@ -272,14 +272,18 @@
+@@ -302,14 +302,18 @@
          # https://github.com/grpc/grpc/issues/41951
          EXTRA_ENV_COMPILE_ARGS += " /Zc:preprocessor"
      elif "linux" in sys.platform:
 -        # GCC by defaults uses C17 so only C++17 needs to be specified.
--        #EXTRA_ENV_COMPILE_ARGS += " -std=c++17"
+-        EXTRA_ENV_COMPILE_ARGS += " -std=c++17"
 +        # GCC by defaults uses C17 so we specify gnu++20 for C++ (to match
 +        # the main build and support modern system Abseil which uses C++20
 +        # std::partial_ordering etc.).
@@ -50,7 +50,7 @@
          EXTRA_ENV_COMPILE_ARGS += (
              " -stdlib=libc++ -fvisibility=hidden -fno-wrapv -fno-exceptions"
              " -DHAVE_UNISTD_H"
-@@ -528,7 +532,11 @@
+@@ -558,7 +562,11 @@
                  + list(GRPCIO_CC_SRCS)
                  + core_c_files
                  + asm_files
@@ -63,8 +63,8 @@
              ),
              include_dirs=list(EXTENSION_INCLUDE_DIRECTORIES),
              libraries=list(EXTENSION_LIBRARIES),
---- a/src/python/grpcio/commands.py
-+++ b/src/python/grpcio/commands.py
+--- a/src/python/grpcio/commands.py	2026-12-14 14:32:18.000000000 +0100
++++ b/src/python/grpcio/commands.py	2026-12-15 04:49:31.881941102 +0100
 @@ -310,7 +310,7 @@
  
          def new_compile(obj, src, ext, cc_args, extra_postargs, pp_opts):

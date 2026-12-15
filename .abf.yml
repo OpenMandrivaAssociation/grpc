@@ -12,6 +12,6 @@ sources:
   xds-ee656c7.tar.gz: d66f431940d4f046d7431dee652507602a91b776
   protobuf-35cd01f.tar.gz: 65cf6208959967a0f743097104e92df5fd9304ab
   grpc-proto-dd549fc.tar.gz: 8f856544d596cb45fb696adfaed67e94be88d90c
-  grpc-1.86.0.tar.gz: b4f890363eac804a73063d96d286c6771ba92552
   boringssl-427ec40.tar.gz: e54cbcb0a8c4522ab8e504812f2d59e9a6ef7851
   data-plane-api-005c18a.tar.gz: b6b8580829cdc8682bc986f731dc37e0fd8c8704
+  grpc-1.86.1.tar.gz: 5a8b75eb1b5fbd71079abf87e2a66687d4210251
